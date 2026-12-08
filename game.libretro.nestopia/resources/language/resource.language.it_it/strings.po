@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.nestopia\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-08-22 06:55+0000\n"
+"PO-Revision-Date: 2026-12-08 12:39+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-nestopia/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Nintendo - NES / Famicom (Nestopia)"
@@ -35,7 +35,7 @@ msgstr "Inserimento automatico FDS"
 
 msgctxt "#30003"
 msgid "Blargg NTSC Filter"
-msgstr "Filtro Blargg NTSC"
+msgstr "Filtro NTSC Blargg"
 
 msgctxt "#30004"
 msgid "Palette"
@@ -43,27 +43,27 @@ msgstr "Tavolozza"
 
 msgctxt "#30005"
 msgid "Mask Overscan (Top Vertical)"
-msgstr "Maschera Overscan (Verticale Superiore)"
+msgstr "Maschera overscan (verticale superiore)"
 
 msgctxt "#30006"
 msgid "Mask Overscan (Bottom Vertical)"
-msgstr "Maschera Overscan (Verticale inferiore)"
+msgstr "Maschera overscan (verticale inferiore)"
 
 msgctxt "#30007"
 msgid "Mask Overscan (Left Horizontal)"
-msgstr "Maschera Overscan (Sinistra Orizzontale)"
+msgstr "Maschera overscan (sinistra orizzontale)"
 
 msgctxt "#30008"
 msgid "Mask Overscan (Right Horizontal)"
-msgstr "Maschera Overscan (Destra Orizzontale)"
+msgstr "Maschera overscan (destra orizzontale)"
 
 msgctxt "#30009"
 msgid "Preferred Aspect Ratio"
-msgstr "Rapporto Dimensioni Preferite"
+msgstr "Proporzioni preferite"
 
 msgctxt "#30010"
 msgid "Game Genie Sound Distortion"
-msgstr "Game Genie distorzione del suono"
+msgstr "Distorsione del suono Game Genie"
 
 msgctxt "#30011"
 msgid "Show Advanced Audio Settings (Reopen menu)"
@@ -71,19 +71,19 @@ msgstr "Mostra impostazioni audio avanzate (riapri menu)"
 
 msgctxt "#30012"
 msgid "Square 1 Channel Volume %"
-msgstr "Canale Quadrato 1 Volume %"
+msgstr "Volume % canale quadrato 1"
 
 msgctxt "#30013"
 msgid "Square 2 Channel Volume %"
-msgstr "Canale Quadrato 2 Volume %"
+msgstr "Volume % canale quadrato 2"
 
 msgctxt "#30014"
 msgid "Triangle Channel Volume %"
-msgstr "Canale Triangolo Volume %"
+msgstr "Volume % canale triangolo"
 
 msgctxt "#30015"
 msgid "Noise Channel Volume %"
-msgstr "Canale Rumore Volume %"
+msgstr "Volume % canale rumore"
 
 msgctxt "#30016"
 msgid "DPCM Channel Volume %"
@@ -91,7 +91,7 @@ msgstr "Volume % canale DPCM"
 
 msgctxt "#30017"
 msgid "FDS Channel Volume %"
-msgstr "Canale FDS Volume %"
+msgstr "Volume % canale FDS"
 
 msgctxt "#30018"
 msgid "MMC5 Channel Volume %"
@@ -99,31 +99,31 @@ msgstr "Volume % canale MMC5"
 
 msgctxt "#30019"
 msgid "VRC6 Channel Volume %"
-msgstr "Canale VRC6 Volume %"
+msgstr "Volume % canale VRC6"
 
 msgctxt "#30020"
 msgid "VRC7 Channel Volume %"
-msgstr "Canale VRC7 Volume %"
+msgstr "Volume % canale VRC7"
 
 msgctxt "#30021"
 msgid "N163 Channel Volume %"
-msgstr "Canale N163 Volume %"
+msgstr "Volume % canale N163"
 
 msgctxt "#30022"
 msgid "S5B Channel Volume %"
-msgstr "Canale S5B Volume %"
+msgstr "Volume % canale S5B"
 
 msgctxt "#30024"
 msgid "4 Player Adapter"
-msgstr "Adattatore Da 4 Giocatori"
+msgstr "Adattatore da 4 giocatori"
 
 msgctxt "#30025"
 msgid "Shift Buttons Clockwise"
-msgstr "Sposta tasti in senso orario"
+msgstr "Sposta i pulsanti in senso orario"
 
 msgctxt "#30026"
 msgid "Arkanoid device"
-msgstr "Dispositivo di Arkanoid"
+msgstr "Dispositivo Arkanoid"
 
 msgctxt "#30027"
 msgid "Zapper device"
@@ -131,27 +131,27 @@ msgstr "Dispositivo Zapper"
 
 msgctxt "#30028"
 msgid "Show Crosshair"
-msgstr "Mostra Mirino"
+msgstr "Mostra mirino"
 
 msgctxt "#30029"
 msgid "Turbo Pulse Speed"
-msgstr "Velocità Turbo Pulse"
+msgstr "Velocità impulso turbo"
 
 msgctxt "#30030"
 msgid "Remove Sprite Limit"
-msgstr "Rimuovi Limite Sprite"
+msgstr "Rimuovi limite sprite"
 
 msgctxt "#30032"
 msgid "RAM Power-on State"
-msgstr "Stato Potenziamento RAM"
+msgstr "Stato di accensione della RAM"
 
 msgctxt "#30033"
 msgid "Arkanoid Paddle Range"
-msgstr "Intervallo rotella Arkanoid"
+msgstr "Intervallo del paddle Arkanoid"
 
 msgctxt "#30034"
 msgid "FDS Savefile Format"
-msgstr "Formato Savefile FDS"
+msgstr "Formato file di salvataggio FDS"
 
 msgctxt "#30035"
 msgid "System"
@@ -163,23 +163,23 @@ msgstr "Cambia la regione di sistema e altre impostazioni relative all'hardware.
 
 msgctxt "#30038"
 msgid "Auto"
-msgstr ""
+msgstr "Auto"
 
 msgctxt "#30039"
 msgid "NTSC"
-msgstr ""
+msgstr "NTSC"
 
 msgctxt "#30040"
 msgid "PAL"
-msgstr ""
+msgstr "PAL"
 
 msgctxt "#30041"
 msgid "Famicom"
-msgstr ""
+msgstr "Famicom"
 
 msgctxt "#30042"
 msgid "Dendy"
-msgstr ""
+msgstr "Dendy"
 
 msgctxt "#30043"
 msgid "Automatically insert first FDS disk on reset."
@@ -187,7 +187,7 @@ msgstr "Inserisci automaticamente il primo disco FDS al reset."
 
 msgctxt "#30044"
 msgid "Define which format will be used by savefiles generated for FDS games. Based on the format chosen, FDS savefiles might be used interchangeably with other cores and standalone emulators. It is recommended to use with caution, as improper handling may cause undesired overwrites, or deletion of the existing saves."
-msgstr "Definire quale formato verrà utilizzato dai salvataggi generati per i giochi FDS. In base al formato scelto, i salvataggi FDS potrebbero essere utilizzati in modo intercambiabile con altri core ed emulatori autonomi. Si raccomanda di usare con cautela, poiché una gestione impropria può causare sovrascritture indesiderate, o la cancellazione dei salvataggi esistenti."
+msgstr "Definisce quale formato verrà usato per i salvataggi generati per i giochi FDS. In base al formato scelto, i salvataggi FDS potrebbero essere usati in modo intercambiabile con altri core ed emulatori standalone. Si raccomanda cautela, perché una gestione impropria può causare sovrascritture indesiderate o la cancellazione dei salvataggi esistenti."
 
 msgctxt "#30045"
 msgid "SAV + UPS (Default)"
@@ -195,15 +195,15 @@ msgstr "SAV + UPS (predefinito)"
 
 msgctxt "#30046"
 msgid "UPS (Standalone Nestopia)"
-msgstr ""
+msgstr "UPS (Nestopia standalone)"
 
 msgctxt "#30047"
 msgid "IPS (Mesen)"
-msgstr ""
+msgstr "IPS (Mesen)"
 
 msgctxt "#30048"
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 msgctxt "#30049"
 msgid "Change aspect ratio, display cropping, color palette and video filter settings."
@@ -215,15 +215,15 @@ msgstr "Abilita i filtri Blargg NTSC."
 
 msgctxt "#30051"
 msgid "Composite Video"
-msgstr "Video Composito"
+msgstr "Video composito"
 
 msgctxt "#30052"
 msgid "S-Video"
-msgstr ""
+msgstr "S-Video"
 
 msgctxt "#30053"
 msgid "RGB SCART"
-msgstr ""
+msgstr "RGB SCART"
 
 msgctxt "#30054"
 msgid "Monochrome"
@@ -231,19 +231,19 @@ msgstr "Monocromatico"
 
 msgctxt "#30055"
 msgid "Color palette to be used. If 'Custom' is selected, the palette used will be taken from the 'custom.pal' file placed in the RetroArch System/BIOS directory."
-msgstr "Tavolozza colori da usare. Se è selezionata 'Personalizzato', la tavolozza utilizzata verrà prelevata dal file 'custom.pal' posizionato nella directory RetroArch System/BIOS."
+msgstr "Tavolozza colori da usare. Se è selezionata 'Personalizzato', la tavolozza verrà presa dal file 'custom.pal' posizionato nella cartella System/BIOS di RetroArch."
 
 msgctxt "#30056"
 msgid "CXA2025AS (US)"
-msgstr ""
+msgstr "CXA2025AS (US)"
 
 msgctxt "#30057"
 msgid "CXA2025AS (JP)"
-msgstr ""
+msgstr "CXA2025AS (JP)"
 
 msgctxt "#30058"
 msgid "Royaltea"
-msgstr ""
+msgstr "Royaltea"
 
 msgctxt "#30059"
 msgid "Consumer"
@@ -259,7 +259,7 @@ msgstr "Alternativo"
 
 msgctxt "#30062"
 msgid "RGB"
-msgstr ""
+msgstr "RGB"
 
 msgctxt "#30063"
 msgid "Digital Prime FBX"
@@ -275,27 +275,27 @@ msgstr "Smooth V2 di FBX"
 
 msgctxt "#30066"
 msgid "Composite Direct FBX"
-msgstr "Composito FBX Diretto"
+msgstr "Composito diretto di FBX"
 
 msgctxt "#30067"
 msgid "PVM-style D93 FBX"
-msgstr "D93 FBX stile PVM"
+msgstr "D93 in stile PVM di FBX"
 
 msgctxt "#30068"
 msgid "NTSC hardware FBX"
-msgstr "FBX hardware NTSC"
+msgstr "Hardware NTSC di FBX"
 
 msgctxt "#30069"
 msgid "NES Classic FBx (fixed)"
-msgstr "NES Classic FBx (fisso)"
+msgstr "NES Classic di FBX (fisso)"
 
 msgctxt "#30070"
 msgid "Restored Wii VC"
-msgstr "Wii VC Ripristinato"
+msgstr "Wii VC ripristinata"
 
 msgctxt "#30071"
 msgid "Wii Virtual Console"
-msgstr ""
+msgstr "Console virtuale Wii"
 
 msgctxt "#30072"
 msgid "Raw"
@@ -307,79 +307,79 @@ msgstr "Personalizzato"
 
 msgctxt "#30074"
 msgid "Mask out (vertically) the potentially random glitchy video output that would have been hidden by the bezel around the edge of a standard-definition television screen."
-msgstr "Maschera (verticalmente) l'uscita video potenzialmente casuale glitchy che sarebbe stato nascosto dalla lunetta intorno al bordo di uno schermo televisivo standard-definizione."
+msgstr "Maschera (in verticale) l'uscita video con possibili glitch casuali che sarebbe stata nascosta dalla cornice attorno al bordo di un televisore a definizione standard."
 
 msgctxt "#30075"
 msgid "Mask out (horizontally) the potentially random glitchy video output that would have been hidden by the bezel around the edge of a standard-definition television screen."
-msgstr "Maschera (orizzontalmente) l'uscita video potenzialmente casuale glitchy che sarebbe stato nascosto dalla lunetta intorno al bordo di uno schermo televisivo standard-definizione."
+msgstr "Maschera (in orizzontale) l'uscita video con possibili glitch casuali che sarebbe stata nascosta dalla cornice attorno al bordo di un televisore a definizione standard."
 
 msgctxt "#30078"
 msgid "Uncorrected"
-msgstr "Non Corretto"
+msgstr "Non corretto"
 
 msgctxt "#30079"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30080"
 msgid "Change audio effects and channel volumes."
-msgstr "Cambia gli effetti audio e i volumi del canale."
+msgstr "Cambia gli effetti audio e i volumi dei canali."
 
 msgctxt "#30081"
 msgid "The Game Genie cheat device could inadvertently introduce sound distortion in games. By enabling this, you can simulate the distortion it would add to a game's sound."
-msgstr "Il dispositivo di trucchi Game Genie potrebbe inavvertitamente introdurre distorsione del suono nei giochi. Abilitando questo, è possibile simulare la distorsione che aggiungerebbe al suono di un gioco."
+msgstr "Il dispositivo per trucchi Game Genie potrebbe introdurre involontariamente distorsione del suono nei giochi. Abilitando questa opzione si simula la distorsione che aggiungerebbe all'audio di un gioco."
 
 msgctxt "#30082"
 msgid "Enable configuration of low-level audio channel parameters."
-msgstr "Abilita la configurazione dei parametri del canale audio a basso livello."
+msgstr "Abilita la configurazione dei parametri di basso livello dei canali audio."
 
 msgctxt "#30083"
 msgid "Modify Square 1 Channel Volume %."
-msgstr "Modifica Canale Quadrato 1 Volume %."
+msgstr "Modifica il volume % del canale quadrato 1."
 
 msgctxt "#30084"
 msgid "Modify Square 2 Channel Volume %."
-msgstr "Modifica Canale Quadrato 2 Volume %."
+msgstr "Modifica il volume % del canale quadrato 2."
 
 msgctxt "#30085"
 msgid "Modify Triangle Channel Volume %."
-msgstr "Modifica Canale Triangolo Volume %."
+msgstr "Modifica il volume % del canale triangolo."
 
 msgctxt "#30086"
 msgid "Modify Noise Channel Volume %."
-msgstr "Modifica Canale Rumore Volume %."
+msgstr "Modifica il volume % del canale rumore."
 
 msgctxt "#30087"
 msgid "Modify DPCM Channel Volume %."
-msgstr "Modifica Canale DPCM Volume %."
+msgstr "Modifica il volume % del canale DPCM."
 
 msgctxt "#30088"
 msgid "Modify FDS Channel Volume %."
-msgstr "Modifica Canale FDS Volume %."
+msgstr "Modifica il volume % del canale FDS."
 
 msgctxt "#30089"
 msgid "Modify MMC5 Channel Volume %."
-msgstr "Modifica Canale MMC5 Volume %."
+msgstr "Modifica il volume % del canale MMC5."
 
 msgctxt "#30090"
 msgid "Modify VRC6 Channel Volume %."
-msgstr "Modifica Canale VRC6 Volume %."
+msgstr "Modifica il volume % del canale VRC6."
 
 msgctxt "#30091"
 msgid "Modify VRC7 Channel Volume %."
-msgstr "Modifica Canale VRC7 Volume %."
+msgstr "Modifica il volume % del canale VRC7."
 
 msgctxt "#30092"
 msgid "Modify N163 Channel Volume %."
-msgstr "Modifica Canale N163 Volume %."
+msgstr "Modifica il volume % del canale N163."
 
 msgctxt "#30093"
 msgid "Modify S5B Channel Volume %."
-msgstr "Modifica Volume Canale S5B %."
+msgstr "Modifica il volume % del canale S5B."
 
 msgctxt "#30095"
 msgid "Input"
-msgstr ""
+msgstr "Input"
 
 msgctxt "#30096"
 msgid "Change input devices and other input related settings."
@@ -387,7 +387,7 @@ msgstr "Cambia i dispositivi di input e altre impostazioni relative agli input."
 
 msgctxt "#30097"
 msgid "Manually select a 4 Player Adapter if needed. Some games will not recognize the adapter correctly through the NstDatabase.xml database, this option should help fix that."
-msgstr "Seleziona manualmente un adattatore da 4 giocatori, se necessario. Alcuni giochi non riconosceranno correttamente l'adattatore attraverso NstDatabase. ml di database, questa opzione dovrebbe aiutare a risolvere il problema."
+msgstr "Seleziona manualmente un adattatore a 4 giocatori, se necessario. Alcuni giochi non riconoscono correttamente l'adattatore tramite il database NstDatabase.xml: questa opzione dovrebbe aiutare a risolvere il problema."
 
 msgctxt "#30098"
 msgid "Rotate the A/B/X/Y buttons clockwise."
@@ -395,11 +395,11 @@ msgstr "Ruota i pulsanti A/B/X/Y in senso orario."
 
 msgctxt "#30099"
 msgid "Select the device you wish to use for the Arkanoid paddle."
-msgstr "Selezionare il dispositivo che si desidera utilizzare per la pagaia Arkanoid."
+msgstr "Seleziona il dispositivo che desideri usare per il paddle Arkanoid."
 
 msgctxt "#30100"
 msgid "Mouse"
-msgstr ""
+msgstr "Mouse"
 
 msgctxt "#30101"
 msgid "Pointer"
@@ -407,7 +407,7 @@ msgstr "Puntatore"
 
 msgctxt "#30102"
 msgid "Set the range for the Arkanoid paddle."
-msgstr "Imposta l'intervallo per la rotella Arkanoid."
+msgstr "Imposta l'intervallo del paddle Arkanoid."
 
 msgctxt "#30103"
 msgid "Combined range of both controllers (32-166)"
@@ -415,19 +415,19 @@ msgstr "Intervallo combinato di entrambi i controller (32-166)"
 
 msgctxt "#30104"
 msgid "Arkanoid I controller range (46-166)"
-msgstr "Arkanoid I Intervallo controller (46-166)"
+msgstr "Intervallo controller Arkanoid I (46-166)"
 
 msgctxt "#30105"
 msgid "Arkanoid II controller range (32-153)"
-msgstr "Arkanoid II Intervallo controller (32-153)"
+msgstr "Intervallo controller Arkanoid II (32-153)"
 
 msgctxt "#30106"
 msgid "Select the device you wish to use for the Zapper."
-msgstr "Selezionare il dispositivo che si desidera utilizzare per lo Zapper."
+msgstr "Seleziona il dispositivo che desideri usare per lo Zapper."
 
 msgctxt "#30107"
 msgid "Light gun"
-msgstr "Pistola Ottica"
+msgstr "Pistola ottica"
 
 msgctxt "#30108"
 msgid "Set whether to show the crosshair when the Zapper is used."
@@ -435,23 +435,23 @@ msgstr "Imposta se mostrare il mirino quando viene utilizzato lo Zapper."
 
 msgctxt "#30109"
 msgid "Set the turbo pulse speed for the Turbo B and Turbo A buttons."
-msgstr "Impostare la velocità di impulso turbo per i pulsanti Turbo B e Turbo A."
+msgstr "Imposta la velocità degli impulsi turbo per i pulsanti Turbo B e Turbo A."
 
 msgctxt "#30110"
 msgid "Emulation Hacks"
-msgstr "Hack di Emulazione"
+msgstr "Hack di emulazione"
 
 msgctxt "#30111"
 msgid "Change processor overclocking and emulation accuracy settings affecting low-level performance and compatibility."
-msgstr "Cambia le impostazioni di overclocking e di precisione di emulazione del processore che influenzano prestazioni e compatibilità di basso livello."
+msgstr "Cambia le impostazioni di overclock e di precisione di emulazione del processore che influiscono su prestazioni e compatibilità di basso livello."
 
 msgctxt "#30112"
 msgid "Remove 8-sprites-per-scanline hardware limit."
-msgstr "Rimuovere il limite hardware 8-sprites-per-scanline."
+msgstr "Rimuove il limite hardware di 8 sprite per scanline."
 
 msgctxt "#30114"
 msgid "RAM values on power up. Some games rely on initial RAM values for random number generation as an example."
-msgstr "Valori RAM sull'alimentazione. Alcuni giochi si basano su valori RAM iniziali per la generazione di numeri casuali come esempio."
+msgstr "Valori della RAM all'accensione. Ad esempio, alcuni giochi si basano sui valori iniziali della RAM per generare numeri casuali."
 
 msgctxt "#30115"
 msgid "Random"
@@ -459,55 +459,55 @@ msgstr "Casuale"
 
 msgctxt "#30116"
 msgid "0x00"
-msgstr ""
+msgstr "0x00"
 
 msgctxt "#30117"
 msgid "0xFF"
-msgstr ""
+msgstr "0xFF"
 
 msgctxt "#30118"
 msgid "Audio Output Filter"
-msgstr ""
+msgstr "Filtro di uscita audio"
 
 msgctxt "#30119"
 msgid "Approximate the analog stage that follows the DAC on real hardware, by applying a first order 220Hz high pass and a first order 14kHz low pass to the mixed output. This removes the DC offset the mixer sits on and rolls off the extreme treble."
-msgstr ""
+msgstr "Approssima lo stadio analogico che segue il DAC sull'hardware reale, applicando un filtro passa-alto del primo ordine a 220Hz e un passa-basso del primo ordine a 14kHz all'uscita mixata. Rimuove l'offset DC su cui si trova il mixer e attenua gli acuti estremi."
 
 msgctxt "#30120"
 msgid "Favored System"
-msgstr ""
+msgstr "Sistema preferito"
 
 msgctxt "#30121"
 msgid "System to prefer for images that do not say which one they want. Images that do say, and images found in the NstDatabase.xml database file, are unaffected. Only applies while 'Force System' is set to 'Auto'. Requires a restart."
-msgstr ""
+msgstr "Sistema da preferire per le immagini che non dicono quale vogliono. Le immagini che lo dicono e quelle trovate nel file di database NstDatabase.xml non sono interessate. Si applica solo mentre 'Forza sistema' è impostato su 'Auto'. Riavvio richiesto."
 
 msgctxt "#30122"
 msgid "Force System"
-msgstr ""
+msgstr "Forza sistema"
 
 msgctxt "#30123"
 msgid "Ignore the system the image asks for and use this one instead. Changing this setting will restart the game."
-msgstr ""
+msgstr "Ignora il sistema richiesto dall'immagine e usa questo al suo posto. La modifica di questa impostazione riavvierà il gioco."
 
 msgctxt "#30124"
 msgid "RetroArch's aspect ratio must be set to 'Core Provided' in the Video settings. 'Auto' will use the NstDatabase.xml database file for region autodetection, defaulting to NTSC if there is no database present. 'Auto', 'NTSC' and 'PAL' give the picture its correct pixel aspect ratio, so it narrows as the overscan mask is raised. '4:3' and '5:4' are display aspect ratios, and fill that shape whatever is masked. 'Uncorrected' gives square pixels."
-msgstr ""
+msgstr "Le proporzioni di RetroArch devono essere impostate su 'Fornite dal core' nelle impostazioni video. 'Auto' userà il file di database NstDatabase.xml per il rilevamento automatico della regione, ripiegando su NTSC se non è presente alcun database. 'Auto', 'NTSC' e 'PAL' danno all'immagine le corrette proporzioni dei pixel, quindi si restringe man mano che la maschera di overscan viene alzata. '4:3' e '5:4' sono proporzioni del display e riempiono quella forma qualunque cosa sia mascherata. 'Non corretto' dà pixel quadrati."
 
 msgctxt "#30125"
 msgid "4:3 (DAR)"
-msgstr ""
+msgstr "4:3 (DAR)"
 
 msgctxt "#30126"
 msgid "5:4 (DAR)"
-msgstr ""
+msgstr "5:4 (DAR)"
 
 msgctxt "#30127"
 msgid "DMC Pop Reducer"
-msgstr ""
+msgstr "Riduttore di pop DMC"
 
 msgctxt "#30128"
 msgid "Halve large direct writes to the DMC level, which are otherwise heard as clicks. Inaccurate, and quietens samples streamed through $4011 as large swings."
-msgstr ""
+msgstr "Dimezza le grandi scritture dirette al livello DMC, che altrimenti si sentono come click. Impreciso: attenua come grandi oscillazioni i campioni trasmessi tramite $4011."
 
 #~ msgctxt "#30001"
 #~ msgid "System Region"
