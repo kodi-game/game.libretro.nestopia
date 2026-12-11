@@ -1,1 +1,1 @@
-nestopia https://github.com/libretro/nestopia/archive/f1e02d12664834536edbf7352995a3d0cd1caef4.tar.gz
+nestopia https://github.com/libretro/nestopia/archive/42058b8d0dd3f1cad84dce3ada9cc42724b57e69.tar.gz

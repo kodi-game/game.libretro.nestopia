@@ -59,7 +59,7 @@ msgstr ""
 
 msgctxt "#30009"
 msgid "Preferred Aspect Ratio"
-msgstr ""
+msgstr "Proporción d'aspeutu preferida"
 
 msgctxt "#30010"
 msgid "Game Genie Sound Distortion"

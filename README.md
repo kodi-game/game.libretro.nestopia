@@ -6,7 +6,7 @@ Nestopia is a portable open source NES/Famicom emulator. It is designed to be as
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 

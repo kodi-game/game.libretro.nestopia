@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="game.libretro.nestopia"
 		name="Nintendo - NES / Famicom (Nestopia)"
-		version="2.0.0.70"
+		version="2.0.0.71"
 		provider-name="Martin Freij, R. Danbrook, Rupert Carmichael">
 	<requires>
 		<import addon="game.libretro" version="1.0.0"/>
@@ -19,7 +19,7 @@
 		<savestate_features>deterministic</savestate_features>
 	</extension>
 	<extension point="xbmc.addon.metadata">
-		<license>GPLv2</license>
+		<license>GPL-2.0-or-later</license>
 		<platform>@PLATFORM@</platform>
 		<source>https://github.com/kodi-game/game.libretro.nestopia</source>
 		<assets>
